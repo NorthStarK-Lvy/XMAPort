@@ -159,7 +159,7 @@ python XMAPort.py --auto --device sky --source https://.../source-rom-full.zip -
 
 ## 致谢
 
-- 本项目使用 AI 辅助编码（Vibe Coding，DeepSeek / GLM / 小米 MiMo 等）
+- DeepSeek V4-Flash, GLM5.3, KIMI K2.7-Code
 - 感谢以下开源项目的支持：
   - [aria2](https://github.com/aria2/aria2)、[7-Zip](https://www.7-zip.org/)
   - [payload-dumper-go](https://github.com/ssut/payload-dumper-go)
