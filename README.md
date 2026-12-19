@@ -53,8 +53,7 @@ XMAPort 面向小米 HyperOS 设备的移植玩法：把一台机型的 HyperOS 
 
 - Windows 10 / 11 64 位
 - Python 3.8+
-- 约 40GB 可用磁盘空间
-- 可访问 GitHub 的网络环境
+- 约 45GB 可用磁盘空间
 
 ## 使用方法
 
@@ -140,8 +139,7 @@ python XMAPort.py --auto --device sky --source https://.../source-rom-full.zip -
 - **ROM 直链**：`--source` / `--target` 必须是官方完整卡刷包（fastboot 线刷包不可用）的直接下载 URL，不能以 `ultimateota` 开头
 - **平台填错会变砖**：`device_platform` 是高通还是联发科务必核实清楚
 - **super 大小要准确**：`device_size` 与目标设备不符可能导致无法刷入或无法开机
-- **磁盘空间**：下载、解包、打包的中间文件较多，建议预留约 40GB
-- **杀毒软件误报**：目录中捆绑的第三方 exe（aria2c、7z、mkfs.erofs 等）可能被误报，请添加信任或临时关闭
+- **磁盘空间**：下载、解包、打包的中间文件较多，建议预留约 45GB
 - **理论支持范围**：小米 11–15、REDMI K50–K90、Note / REDMI 12–15 系列（详见下表实际测试情况）
 - **命令行模式找不到设备代号**：目标设备代号即底包 ROM 中 MIUI/HyperOS 版本号后的设备代号（如 `OS2.0.204.0.VMWCNXM` 中的 `sky`）
 
